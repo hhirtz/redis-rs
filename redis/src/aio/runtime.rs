@@ -14,9 +14,6 @@ use crate::errors::RedisError;
 #[cfg(feature = "smol-comp")]
 use smol_timeout::TimeoutExt;
 
-mod semaphore;
-pub(crate) use semaphore::Semaphore;
-
 #[derive(Clone, Copy, Debug)]
 pub(crate) enum Runtime {
     #[cfg(feature = "tokio-comp")]
